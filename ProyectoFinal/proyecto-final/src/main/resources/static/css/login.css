@@ -15,7 +15,7 @@ body {
     color: #333;
 }
 
-.auth-card {
+.tarjeta-autenticacion {
     background: #ffffff;
     width: 100%;
     max-width: 420px;
@@ -24,31 +24,31 @@ body {
     overflow: hidden;
 }
 
-.auth-header {
+.encabezado-autenticacion {
     background-color: #435d7d;
     color: #ffffff;
     padding: 1.5rem 2rem;
     text-align: center;
 }
 
-.auth-header h1 {
+.encabezado-autenticacion h1 {
     font-size: 1.45rem;
     font-weight: 600;
     margin-bottom: 0.25rem;
 }
 
-.auth-header p {
+.encabezado-autenticacion p {
     font-size: 0.88rem;
     color: #d1dbed;
 }
 
-.tabs {
+.pestanas {
     display: flex;
     border-bottom: 1px solid #e2e8f0;
     background: #f8fafc;
 }
 
-.tab-btn {
+.boton-pestana {
     flex: 1;
     padding: 0.9rem;
     text-align: center;
@@ -62,40 +62,40 @@ body {
     border-bottom: 3px solid transparent;
 }
 
-.tab-btn.active {
+.boton-pestana.activo {
     color: #435d7d;
     background: #ffffff;
     border-bottom-color: #435d7d;
 }
 
-.auth-body {
+.cuerpo-autenticacion {
     padding: 1.8rem 2rem 2rem;
 }
 
-.alert {
+.alerta {
     padding: 0.75rem 1rem;
     border-radius: 4px;
     margin-bottom: 1.2rem;
     font-size: 0.9rem;
 }
 
-.alert-error {
+.alerta-error {
     background-color: #fde8e8;
     color: #9b1c1c;
     border: 1px solid #f8b4b4;
 }
 
-.alert-success {
+.alerta-exito {
     background-color: #def7ec;
     color: #03543f;
     border: 1px solid #84e1bc;
 }
 
-.form-group {
+.grupo-formulario {
     margin-bottom: 1.2rem;
 }
 
-.form-group label {
+.grupo-formulario label {
     display: block;
     font-size: 0.9rem;
     font-weight: 600;
@@ -103,7 +103,7 @@ body {
     color: #374151;
 }
 
-.form-group input {
+.grupo-formulario input {
     width: 100%;
     padding: 0.65rem 0.85rem;
     border: 1px solid #cbd5e1;
@@ -112,13 +112,13 @@ body {
     transition: border-color 0.2s;
 }
 
-.form-group input:focus {
+.grupo-formulario input:focus {
     outline: none;
     border-color: #435d7d;
     box-shadow: 0 0 0 2px rgba(67, 93, 125, 0.15);
 }
 
-.btn-submit {
+.boton-enviar {
     width: 100%;
     padding: 0.75rem;
     border: none;
@@ -131,18 +131,18 @@ body {
     margin-top: 0.3rem;
 }
 
-.btn-login {
+.boton-iniciar {
     background-color: #435d7d;
 }
 
-.btn-register {
+.boton-registrar {
     background-color: #28a745;
 }
 
-.btn-submit:hover {
+.boton-enviar:hover {
     opacity: 0.92;
 }
 
-.hidden {
+.oculto {
     display: none;
 }

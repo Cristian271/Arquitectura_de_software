@@ -11,12 +11,12 @@ body {
     padding: 2rem 1.5rem;
 }
 
-.container {
+.contenedor {
     max-width: 1180px;
     margin: 0 auto;
 }
 
-.session-bar {
+.barra-sesion {
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -25,12 +25,12 @@ body {
     font-size: 0.9rem;
 }
 
-.session-user {
+.usuario-sesion {
     color: #435d7d;
     font-weight: 600;
 }
 
-.btn-logout {
+.boton-salir {
     text-decoration: none;
     background-color: #6c757d;
     color: #fff;
@@ -40,12 +40,12 @@ body {
     transition: background 0.2s;
 }
 
-.btn-logout:hover {
+.boton-salir:hover {
     background-color: #5a6268;
 }
 
 /* Alertas */
-.alert {
+.alerta {
     padding: 0.85rem 1.2rem;
     border-radius: 4px;
     margin-bottom: 1rem;
@@ -55,19 +55,19 @@ body {
     align-items: center;
 }
 
-.alert-success {
+.alerta-exito {
     background-color: #d4edda;
     color: #155724;
     border: 1px solid #c3e6cb;
 }
 
-.alert-error {
+.alerta-error {
     background-color: #f8d7da;
     color: #721c24;
     border: 1px solid #f5c6cb;
 }
 
-.alert-close {
+.cerrar-alerta {
     background: none;
     border: none;
     font-size: 1.2rem;
@@ -76,14 +76,14 @@ body {
 }
 
 /* Contenedor de tabla */
-.table-wrapper {
+.contenedor-tabla {
     background: #fff;
     border-radius: 4px;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
     overflow: hidden;
 }
 
-.table-title {
+.titulo-tabla {
     background: #435d7d;
     color: #fff;
     padding: 1.1rem 1.8rem;
@@ -94,22 +94,22 @@ body {
     gap: 1rem;
 }
 
-.table-title h2 {
+.titulo-tabla h2 {
     font-size: 1.5rem;
     font-weight: 500;
 }
 
-.table-title h2 b {
+.titulo-tabla h2 b {
     font-weight: 700;
 }
 
-.title-actions {
+.acciones-titulo {
     display: flex;
     gap: 0.65rem;
     align-items: center;
 }
 
-.btn {
+.boton {
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
@@ -124,45 +124,45 @@ body {
     transition: opacity 0.2s;
 }
 
-.btn:hover {
+.boton:hover {
     opacity: 0.9;
 }
 
-.btn-danger {
+.boton-peligro {
     background-color: #d9534f;
 }
 
-.btn-success {
+.boton-exito {
     background-color: #28a745;
 }
 
-.btn-secondary {
+.boton-secundario {
     background-color: #6c757d;
 }
 
-.btn-primary {
+.boton-primario {
     background-color: #435d7d;
 }
 
-.btn svg {
+.boton svg {
     width: 16px;
     height: 16px;
     fill: currentColor;
 }
 
 /* Tabla */
-.table-responsive {
+.tabla-responsiva {
     width: 100%;
     overflow-x: auto;
 }
 
-table.table {
+table.tabla {
     width: 100%;
     border-collapse: collapse;
 }
 
-table.table th,
-table.table td {
+table.tabla th,
+table.tabla td {
     border-color: #e9e9e9;
     padding: 0.85rem 1rem;
     vertical-align: middle;
@@ -171,44 +171,44 @@ table.table td {
     font-size: 0.92rem;
 }
 
-table.table thead th {
+table.tabla thead th {
     border-bottom: 2px solid #e9e9e9;
     color: #333;
     font-weight: 700;
     background: #fff;
 }
 
-table.table tbody tr:nth-of-type(odd) {
+table.tabla tbody tr:nth-of-type(odd) {
     background-color: #fcfcfc;
 }
 
-table.table tbody tr:nth-of-type(even) {
+table.tabla tbody tr:nth-of-type(even) {
     background-color: #f5f5f5;
 }
 
-table.table tbody tr:hover {
+table.tabla tbody tr:hover {
     background: #eef3f8;
 }
 
-.col-check {
+.columna-casilla {
     width: 48px;
     text-align: center !important;
 }
 
-.custom-checkbox {
+.casilla-personalizada {
     width: 17px;
     height: 17px;
     cursor: pointer;
     accent-color: #435d7d;
 }
 
-.actions-cell {
+.celda-acciones {
     display: flex;
     align-items: center;
     gap: 0.75rem;
 }
 
-.action-btn {
+.boton-accion {
     background: none;
     border: none;
     cursor: pointer;
@@ -219,31 +219,31 @@ table.table tbody tr:hover {
     transition: transform 0.15s;
 }
 
-.action-btn:hover {
+.boton-accion:hover {
     transform: scale(1.15);
 }
 
-.action-edit {
+.accion-editar {
     color: #FFC107;
 }
 
-.action-delete {
+.accion-eliminar {
     color: #F44336;
 }
 
-.action-btn svg {
+.boton-accion svg {
     width: 19px;
     height: 19px;
     fill: currentColor;
 }
 
-.empty-state {
+.estado-vacio {
     text-align: center !important;
     padding: 2.5rem !important;
     color: #888;
 }
 
-.table-footer {
+.pie-tabla {
     padding: 0.9rem 1.8rem;
     background: #fff;
     display: flex;
@@ -254,7 +254,7 @@ table.table tbody tr:hover {
 }
 
 /* Modales */
-.modal-backdrop {
+.fondo-modal {
     display: none;
     position: fixed;
     inset: 0;
@@ -265,21 +265,21 @@ table.table tbody tr:hover {
     padding: 1rem;
 }
 
-.modal-backdrop.active {
+.fondo-modal.activo {
     display: flex;
 }
 
-.modal-dialog {
+.cuadro-modal {
     background: #fff;
     width: 100%;
     max-width: 430px;
     border-radius: 4px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
     overflow: hidden;
-    animation: modalFadeIn 0.2s ease;
+    animation: aparicionModal 0.2s ease;
 }
 
-@keyframes modalFadeIn {
+@keyframes aparicionModal {
     from {
         transform: translateY(-15px);
         opacity: 0;
@@ -290,7 +290,7 @@ table.table tbody tr:hover {
     }
 }
 
-.modal-header {
+.encabezado-modal {
     padding: 1.15rem 1.5rem;
     border-bottom: 1px solid #e5e5e5;
     display: flex;
@@ -298,13 +298,13 @@ table.table tbody tr:hover {
     align-items: center;
 }
 
-.modal-header h3 {
+.encabezado-modal h3 {
     font-size: 1.2rem;
     color: #435d7d;
     font-weight: 600;
 }
 
-.modal-close {
+.cerrar-modal {
     background: none;
     border: none;
     font-size: 1.4rem;
@@ -312,15 +312,15 @@ table.table tbody tr:hover {
     cursor: pointer;
 }
 
-.modal-body {
+.cuerpo-modal {
     padding: 1.25rem 1.5rem;
 }
 
-.form-group {
+.grupo-formulario {
     margin-bottom: 1rem;
 }
 
-.form-group label {
+.grupo-formulario label {
     display: block;
     margin-bottom: 0.35rem;
     font-size: 0.88rem;
@@ -328,7 +328,7 @@ table.table tbody tr:hover {
     color: #555;
 }
 
-.form-control {
+.control-formulario {
     width: 100%;
     padding: 0.55rem 0.75rem;
     border: 1px solid #ccc;
@@ -337,12 +337,12 @@ table.table tbody tr:hover {
     font-family: inherit;
 }
 
-.form-control:focus {
+.control-formulario:focus {
     outline: none;
     border-color: #435d7d;
 }
 
-.modal-footer {
+.pie-modal {
     background: #ecf0f1;
     padding: 0.9rem 1.5rem;
     display: flex;
@@ -350,7 +350,7 @@ table.table tbody tr:hover {
     gap: 0.6rem;
 }
 
-.warning-text {
+.texto-advertencia {
     color: #b45309;
     font-size: 0.83rem;
     margin-top: 0.6rem;
